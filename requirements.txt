@@ -1,0 +1,49 @@
+# Core PDF processing
+pypdf
+ocrmypdf
+pinecone-client
+tqdm
+requests
+python-dotenv
+python-magic
+pillow
+pdfminer.six
+PyPDF2
+PyMuPDF
+
+# Docling ecosystem (PDF to Markdown conversion)
+docling
+rapidocr-onnxruntime
+rapidocr
+
+# Tesseract OCR support (alternative backend)
+tesseract
+tesseract-ocr
+tesseract-ocr-nld
+tesseract-ocr-eng
+pytesseract
+tesserocr
+
+# Additional dependencies for Docling
+pypdfium2
+opencv-python
+scikit-image
+pylatexenc
+marko
+python-docx
+python-pptx
+openpyxl
+lxml
+rtree
+
+# EasyOCR support (alternative backend)
+easyocr
+
+# ML/AI dependencies for Docling
+torch
+torchvision
+transformers
+accelerate
+
+mistralai
+python-dotenv
